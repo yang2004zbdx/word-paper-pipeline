@@ -21,7 +21,9 @@ flowchart LR
     E --> F["写正文"] --> G["做图"] --> H["排版出 docx"] --> I["挂引用"] --> J["验收交付"]
 ```
 
-顺序不能乱，每一步都留下一个文件，后面出问题能退回去。下面按步说，具体怎么做在 `references/` 里。
+<p align="center">图 1　从读要求到交付 PDF 的先后顺序</p>
+
+顺序不能乱，每一步都留下一个文件，后面出问题能退回去（图 1 从左往右）。下面按步说，具体怎么做在 `references/` 里。
 
 **先把要求翻译成条目。** 字数按哪个口径、参考文献要几篇、近五年占多少、图表要不要编号、封面什么格式，一条条写下来。含糊的地方先假设一个，让对方确认，别写到一半再改。
 
@@ -35,9 +37,26 @@ flowchart LR
 
 **交之前逐页看 PDF。** 中文缺字、图被拆到下一页、表格只剩两行在第二页，这些在 Word 里看不出来，导出 PDF 才看得见。
 
+走到哪一步都该留下一个文件，出问题顺着往回找（表 1）。
+
+<p align="center">表 1　各阶段留下的文件</p>
+
+| 步骤 | 留下的文件 | 给谁用 |
+| :--- | :--- | :--- |
+| 读要求 | `选题与写作框架.md` | 自己对照，也是给老师看的依据 |
+| 定模板 | `template.json` | 渲染时读，换版式只改这一个 |
+| 找文献 | 候选题录 CSV | 确认篇数和年份分布 |
+| 下载 | `download_queue.csv` + 五个主题目录 | 断点续传，也知道谁没下到 |
+| 录 Zotero | 题录清单、`.bib`、`.ris` | 导入、以后改文献 |
+| 写作 | `content.json` | 渲染的唯一来源 |
+| 做图 | `figs/*.png` | 插进 docx |
+| 验收 | 导出的 PDF | 逐页看 |
+
 ## 脚本
 
-`scripts/` 下有十七个，常用的就几个：
+`scripts/` 下有十七个，常用的七个列在表 2。
+
+<p align="center">表 2　常用脚本</p>
 
 | 脚本 | 干什么 |
 | :--- | :--- |
@@ -49,7 +68,7 @@ flowchart LR
 | `extract_pdf_images.py` | 从 PDF 里抽图，或者批量抽首页摘要给写作用 |
 | `fig_primitives.py` | 画示意图用的几个图元：方框、箭头、序号圆圈 |
 
-其余十个是 Zotero 引用那一套（`prepare_docx.py`、`build_citations.py`、`zotero_refresh.vbs` 等），只有在需要把文本引用升级成真引用域时才用得上，步骤写在 `references/06-citations.md`。
+表 2 之外还有十个，是 Zotero 引用那一套（`prepare_docx.py`、`build_citations.py`、`zotero_refresh.vbs` 等），只有在需要把文本引用升级成真引用域时才用得上，步骤写在 `references/06-citations.md`。
 
 ## 磨人的地方
 
