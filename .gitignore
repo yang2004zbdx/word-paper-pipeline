@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.pyc
+work/
+*.docx
+*.pdf
+*.log
+demo_*.png
+test_*.png

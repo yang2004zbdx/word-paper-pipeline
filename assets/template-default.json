@@ -1,0 +1,13 @@
+{
+  "_comment": "默认模板：A4、页边距2.5cm、正文宋体小四1.5倍行距首行缩进2字符、标题黑体、图表注五号、参考文献五号悬挂缩进",
+  "page": {"width_cm": 21.0, "height_cm": 29.7, "margin_cm": 2.5},
+  "title": {"size": 18, "bold": true, "zh": "黑体", "en": "Times New Roman", "align": "center", "after": 12, "line": 1.4},
+  "abstract": {"size": 10.5, "label": "摘要：", "line": 1.5, "indent_pt": 21},
+  "keywords": {"size": 10.5, "label": "关键词：", "line": 1.5, "indent_pt": 21},
+  "body": {"size": 12, "zh": "宋体", "en": "Times New Roman", "line": 1.5, "indent_chars": 2, "before": 0, "after": 0},
+  "h1": {"size": 15, "zh": "黑体", "before": 14, "after": 8, "line": 1.4},
+  "h2": {"size": 13, "zh": "黑体", "before": 8, "after": 4, "line": 1.4},
+  "caption": {"size": 10.5, "zh": "宋体", "line": 1.2},
+  "refs": {"title_size": 15, "size": 10.5, "line": 1.3, "hanging_pt": 21, "heading": "参考文献"},
+  "table": {"size": 10.5, "header_bold": true, "top_bottom_pt": 1.5, "mid_pt": 0.75}
+}
