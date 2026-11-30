@@ -5,13 +5,7 @@
 ![platform](https://img.shields.io/badge/Windows-Word%20%2B%20Zotero%207-1f6feb?style=flat-square)
 ![python](https://img.shields.io/badge/python-3.9%2B-3776ab?style=flat-square&logo=python&logoColor=white)
 
-</div>
 
-这是我写课程报告时慢慢攒出来的一套流程和脚本。起因是《汽车底盘一体化综合控制与智能车辆》这门课的作业：六千字，参考文献不能少于三十篇，还得有图有表。
-
-第一稿写得挺快，后面全花在返工上。排版改了三遍，因为写到一半才发现字号不对，换完字号每行字数变了，图表宽度也得跟着重排。引用编号错了两轮，中间补了两篇文献，后面全部顺移，只能一个个改。最后交之前数了一下字数，跟 Word 状态栏显示的数差了四百多。
-
-第二篇就把顺序倒过来：先把要求拆成能打勾的条目，版式先定死，文献找齐下全、录进 Zotero，然后才开始写字。写作时只管内容，排版交给脚本重跑。
 
 ## 流程
 
